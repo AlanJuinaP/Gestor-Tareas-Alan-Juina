@@ -37,3 +37,13 @@ No se registraron defectos durante esta ejecución. Sin embargo, estos resultado
 ## 5. Reflexión crítica
 
 La documentación de los casos de prueba permitió organizar de mejor manera las verificaciones realizadas y relacionar cada escenario con el comportamiento esperado del sistema. También fue importante incluir pruebas negativas, porque no basta con comprobar que el programa funciona cuando recibe datos correctos; es necesario revisar cómo responde cuando el usuario comete errores. Como siguiente paso, sería conveniente ampliar las pruebas para cubrir situaciones adicionales relacionadas con el archivo de almacenamiento y la recuperación ante posibles fallos.
+
+## 6. Registro de defectos
+
+Durante la ejecución de los nueve casos de prueba no se identificaron defectos funcionales. Todas las operaciones evaluadas presentaron el comportamiento esperado y los errores provocados mediante entradas inválidas fueron controlados por el sistema.
+
+| Identificador | Descripción del defecto | Severidad | Estado |
+|---|---|---|---|
+| No aplica | No se registraron defectos durante la ejecución inicial. | No aplica | Sin defectos registrados |
+
+Aunque no se reportaron defectos, se reconoce que las pruebas realizadas cubren escenarios específicos y que todavía pueden existir situaciones no evaluadas.

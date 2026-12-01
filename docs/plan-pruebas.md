@@ -95,3 +95,41 @@ Cuando se realicen correcciones, se volverán a ejecutar las pruebas correspondi
 La planificación de las pruebas permite trabajar de manera más ordenada y evita que la evaluación se limite a comprobar únicamente si la aplicación puede ejecutarse. En este proyecto es importante considerar tanto las operaciones habituales como las situaciones en las que el usuario puede ingresar información incorrecta.
 
 También se debe tener presente que superar las pruebas funcionales no significa que el sistema esté completamente libre de errores. Por ello, se utilizarán diferentes tipos de pruebas y se conservarán evidencias de los resultados, de modo que el dictamen final esté respaldado por comprobaciones reales.
+
+## 10. Resultados y métricas de ejecución
+
+Después de ejecutar los nueve casos de prueba automatizados con Vitest, se obtuvieron los siguientes resultados:
+
+| Indicador | Resultado |
+|---|---:|
+| Casos diseñados | 9 |
+| Casos ejecutados | 9 |
+| Casos aprobados | 9 |
+| Casos fallidos | 0 |
+| Porcentaje de aprobación | 100 % |
+| Tasa de ejecución | 100 % |
+| Defectos registrados | 0 |
+| Defectos críticos abiertos | 0 |
+
+### Cobertura del código
+
+Para complementar los resultados funcionales se utilizó Vitest con el proveedor de cobertura V8. La ejecución presentó los siguientes valores:
+
+| Archivo | Instrucciones | Ramas | Funciones | Líneas |
+|---|---:|---:|---:|---:|
+| almacenamiento.js | 71,42 % | 55,55 % | 100 % | 71,42 % |
+| gestor.js | 90,62 % | 85 % | 100 % | 90 % |
+| tarea.js | 100 % | 100 % | 100 % | 100 % |
+| **Total** | **85,48 %** | **77,41 %** | **100 %** | **85 %** |
+
+### Análisis de resultados
+
+Los resultados muestran que el gestor de tareas cumple satisfactoriamente con los escenarios funcionales evaluados. Las operaciones de creación, consulta, actualización y eliminación respondieron de acuerdo con lo esperado. También se comprobó que la información registrada puede recuperarse después de inicializar nuevamente el gestor.
+
+La cobertura global de instrucciones alcanzó el 85,48 %, mientras que la cobertura de funciones llegó al 100 %. Sin embargo, la cobertura de ramas fue del 77,41 %, lo que demuestra que todavía existen condiciones que no han sido evaluadas completamente. El archivo de almacenamiento JSON presentó la menor cobertura, por lo que representa una oportunidad de mejora.
+
+Es importante señalar que estos porcentajes reflejan únicamente el código recorrido por las pruebas realizadas. No garantizan por sí solos la ausencia de defectos ni permiten afirmar que todos los escenarios posibles fueron validados.
+
+### Reflexión crítica
+
+La medición permitió complementar los resultados de las pruebas funcionales con información más concreta sobre el código ejecutado. Aunque los resultados son favorables, también muestran que no es suficiente obtener un 100 % de pruebas aprobadas, ya que pueden quedar condiciones internas sin comprobar. Considero necesario ampliar las pruebas relacionadas con el almacenamiento para conseguir una evaluación más completa de la fiabilidad del sistema.
