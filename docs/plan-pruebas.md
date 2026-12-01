@@ -1,0 +1,97 @@
+# Plan de pruebas del gestor de tareas
+
+## 1. Objetivo
+
+El objetivo de este plan es establecer cómo se comprobará el funcionamiento del gestor de tareas, identificando posibles errores antes de considerar que la aplicación está lista para su entrega.
+
+Las pruebas estarán enfocadas en verificar que las operaciones principales se ejecuten correctamente, que los datos se almacenen de forma adecuada y que el sistema responda de manera controlada cuando se ingresen datos incorrectos.
+
+Para organizar este proceso se tomarán como referencia los principios de documentación y ejecución de pruebas de la norma ISO/IEC/IEEE 29119.
+
+## 2. Alcance de las pruebas
+
+La evaluación comprenderá las siguientes funcionalidades:
+
+- Creación de tareas.
+- Consulta de tareas registradas.
+- Actualización del estado de una tarea.
+- Eliminación de tareas.
+- Almacenamiento y recuperación de información mediante JSON.
+- Validación de datos ingresados.
+- Manejo de errores ante operaciones no permitidas.
+
+También se revisará que el código esté organizado en módulos para facilitar su comprensión y mantenimiento.
+
+## 3. Ambiente de pruebas
+
+Las pruebas se realizarán en un equipo local utilizando las siguientes herramientas:
+
+| Elemento | Herramienta |
+|---|---|
+| Sistema de desarrollo | Windows |
+| Editor de código | Visual Studio Code |
+| Entorno de ejecución | Node.js |
+| Gestor de paquetes | npm |
+| Lenguaje | JavaScript |
+| Framework de pruebas | Vitest |
+| Almacenamiento | Archivo JSON |
+| Control de versiones | Git y GitHub |
+
+Las pruebas automatizadas se ejecutarán desde la terminal de Visual Studio Code mediante los comandos configurados en el proyecto.
+
+## 4. Tipos de pruebas
+
+Se utilizarán diferentes tipos de pruebas para evaluar el comportamiento del sistema:
+
+**Pruebas funcionales:** permitirán comprobar que las operaciones de creación, consulta, actualización y eliminación produzcan los resultados esperados.
+
+**Pruebas negativas:** comprobarán cómo responde el sistema cuando recibe información incompleta, incorrecta o cuando se intenta operar sobre una tarea inexistente.
+
+**Pruebas de límites:** permitirán evaluar situaciones como títulos vacíos, identificadores inválidos o datos que no cumplen las condiciones establecidas.
+
+**Pruebas de persistencia y recuperación:** verificarán que las tareas se guarden en el archivo JSON y puedan recuperarse correctamente al iniciar nuevamente el sistema.
+
+## 5. Riesgos durante las pruebas
+
+| Riesgo | Posible efecto | Acción preventiva |
+|---|---|---|
+| Datos incorrectos | Resultados inesperados. | Utilizar diferentes entradas válidas e inválidas. |
+| Problemas con el archivo JSON | Pérdida o lectura incorrecta de información. | Comprobar los procesos de lectura y escritura. |
+| Identificadores inexistentes | Actualizaciones o eliminaciones incorrectas. | Verificar la existencia de cada tarea. |
+| Fallos en las pruebas automatizadas | Dificultad para identificar errores. | Revisar los resultados y repetir las pruebas cuando sea necesario. |
+
+## 6. Responsables
+
+El desarrollo, la ejecución de las pruebas, el registro de resultados y la documentación estarán a cargo del estudiante responsable del proyecto.
+
+Se utilizarán pruebas automatizadas y comprobaciones manuales para verificar el comportamiento del gestor de tareas.
+
+## 7. Criterios de aceptación
+
+Para considerar satisfactoria la evaluación se utilizarán los siguientes criterios:
+
+- Las cuatro operaciones principales deben funcionar correctamente.
+- Se deben diseñar al menos ocho casos de prueba.
+- Al menos cinco casos deben ejecutarse de manera automatizada.
+- Se espera que al menos el 80 % de los casos ejecutados sean aprobados.
+- No deben quedar defectos críticos abiertos.
+- La información debe conservarse correctamente en el almacenamiento JSON.
+- Los errores deben gestionarse sin provocar interrupciones inesperadas.
+
+Estos criterios se utilizarán como referencia para emitir el dictamen final de calidad.
+
+## 8. Registro de resultados y evidencias
+
+Durante la ejecución se registrarán los resultados de cada caso de prueba, indicando si fue aprobado o rechazado.
+
+También se conservarán capturas de la terminal, resultados de Vitest, archivos JSON y cualquier evidencia que permita comprobar el comportamiento de la aplicación.
+
+Si se encuentra un defecto, se documentará su descripción, los pasos para reproducirlo, el resultado esperado, el resultado obtenido y su nivel de severidad.
+
+Cuando se realicen correcciones, se volverán a ejecutar las pruebas correspondientes para comprobar que el problema haya sido solucionado.
+
+## 9. Reflexión crítica
+
+La planificación de las pruebas permite trabajar de manera más ordenada y evita que la evaluación se limite a comprobar únicamente si la aplicación puede ejecutarse. En este proyecto es importante considerar tanto las operaciones habituales como las situaciones en las que el usuario puede ingresar información incorrecta.
+
+También se debe tener presente que superar las pruebas funcionales no significa que el sistema esté completamente libre de errores. Por ello, se utilizarán diferentes tipos de pruebas y se conservarán evidencias de los resultados, de modo que el dictamen final esté respaldado por comprobaciones reales.
