@@ -133,3 +133,18 @@ Es importante señalar que estos porcentajes reflejan únicamente el código rec
 ### Reflexión crítica
 
 La medición permitió complementar los resultados de las pruebas funcionales con información más concreta sobre el código ejecutado. Aunque los resultados son favorables, también muestran que no es suficiente obtener un 100 % de pruebas aprobadas, ya que pueden quedar condiciones internas sin comprobar. Considero necesario ampliar las pruebas relacionadas con el almacenamiento para conseguir una evaluación más completa de la fiabilidad del sistema.
+
+## 7. Limitaciones y riesgos residuales
+
+Aunque los nueve casos de prueba fueron aprobados, la evaluación realizada tiene algunas limitaciones. Las pruebas se concentraron principalmente en las operaciones básicas del gestor y no cubrieron todas las situaciones que podrían presentarse durante su utilización.
+
+Entre los riesgos que todavía pueden existir se encuentran:
+
+- **Archivo JSON dañado:** no se han evaluado todos los escenarios relacionados con archivos que contienen información incorrecta o incompleta.
+- **Errores de almacenamiento:** podrían presentarse problemas al guardar información por falta de permisos o inconvenientes con el sistema de archivos.
+- **Entradas no contempladas:** existen combinaciones de datos que no fueron incluidas en los casos de prueba.
+- **Cobertura incompleta:** la cobertura de ramas alcanzó el 77,41 %, por lo que todavía existen condiciones que necesitan una evaluación adicional.
+
+Estos riesgos no significan que el sistema haya presentado fallos durante las pruebas, sino que representan situaciones que todavía requieren mayor verificación.
+
+Como medida de mejora, se recomienda ampliar las pruebas del módulo de almacenamiento, evaluar diferentes entradas inválidas y comprobar el comportamiento del sistema ante errores de lectura y escritura.
