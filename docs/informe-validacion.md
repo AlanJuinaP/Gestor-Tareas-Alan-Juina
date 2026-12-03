@@ -26,8 +26,8 @@ Comprobar que la información recuperada desde el archivo JSON tenga una estruct
 
 ## 3. Conclusión
 
-El desarrollo y la evaluación del Gestor de Tareas permitieron comprobar el funcionamiento de sus operaciones principales mediante pruebas automatizadas. Los resultados fueron favorables, ya que todos los casos ejecutados fueron aprobados y se obtuvo una cobertura de instrucciones del 85,48 %.
+El desarrollo y la evaluación del Gestor de Tareas permitieron aplicar diferentes actividades de verificación y validación durante la construcción del sistema. Mediante las pruebas automatizadas se comprobó que las operaciones principales funcionan de acuerdo con los resultados esperados. Los nueve casos ejecutados fueron aprobados y se obtuvo una cobertura de instrucciones del 85,48 %.
 
-A pesar de estos resultados, la evaluación también permitió identificar aspectos que todavía pueden mejorarse, principalmente en el almacenamiento y en las condiciones que no fueron cubiertas por las pruebas.
+Además, la comprobación manual permitió verificar que la información registrada puede almacenarse y recuperarse correctamente mediante el archivo JSON. A pesar de estos resultados favorables, la evaluación también permitió identificar aspectos que todavía pueden mejorarse, principalmente en el almacenamiento y en las condiciones que no fueron cubiertas por las pruebas.
 
-Por lo tanto, el sistema cumple satisfactoriamente con los criterios definidos para esta evaluación, pero necesita las mejoras señaladas para fortalecer su fiabilidad y ofrecer mayores garantías de funcionamiento.
+Por lo tanto, el sistema se considera aceptable con condiciones para el alcance evaluado. Antes de utilizarlo en un entorno real, sería conveniente implementar las mejoras propuestas para fortalecer su fiabilidad y ofrecer mayores garantías de funcionamiento.

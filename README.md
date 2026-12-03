@@ -66,6 +66,8 @@ Para ejecutar las pruebas y generar el informe de cobertura:
 npx vitest run --coverage
 ```
 
+**Nota:** El proyecto implementa la lógica del gestor mediante módulos JavaScript. Las operaciones pueden utilizarse importando la clase `GestorTareas` y el módulo `AlmacenamientoJSON` desde los archivos correspondientes.
+
 ## 7. Estructura del proyecto
 
 ```text
@@ -84,6 +86,7 @@ Gestor-Tareas/
 ├── data/
 │   └── tareas.json
 ├── evidencias/
+├── .gitignore
 ├── package.json
 ├── package-lock.json
 └── README.md

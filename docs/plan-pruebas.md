@@ -111,6 +111,8 @@ Después de ejecutar los nueve casos de prueba automatizados con Vitest, se obtu
 | Defectos registrados | 0 |
 | Defectos críticos abiertos | 0 |
 
+Además de los nueve casos automatizados ejecutados con Vitest, se realizó una comprobación manual adicional de persistencia. En ella se creó una tarea, se verificó su almacenamiento en el archivo data/tareas.json y posteriormente se comprobó su recuperación desde una nueva instancia del gestor. El resultado también fue satisfactorio.
+
 ### Cobertura del código
 
 Para complementar los resultados funcionales se utilizó Vitest con el proveedor de cobertura V8. La ejecución presentó los siguientes valores:
@@ -134,7 +136,7 @@ Es importante señalar que estos porcentajes reflejan únicamente el código rec
 
 La medición permitió complementar los resultados de las pruebas funcionales con información más concreta sobre el código ejecutado. Aunque los resultados son favorables, también muestran que no es suficiente obtener un 100 % de pruebas aprobadas, ya que pueden quedar condiciones internas sin comprobar. Considero necesario ampliar las pruebas relacionadas con el almacenamiento para conseguir una evaluación más completa de la fiabilidad del sistema.
 
-## 7. Limitaciones y riesgos residuales
+## 11. Limitaciones y riesgos residuales
 
 Aunque los nueve casos de prueba fueron aprobados, la evaluación realizada tiene algunas limitaciones. Las pruebas se concentraron principalmente en las operaciones básicas del gestor y no cubrieron todas las situaciones que podrían presentarse durante su utilización.
 

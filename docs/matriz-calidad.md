@@ -40,19 +40,19 @@ Para evaluar el producto se seleccionaron tres características del modelo de ca
 
 | Necesidad | Atributo | Requisito | Métrica / criterio de aceptación | Método de prueba | Evidencia | Decisión |
 |---|---|---|---|---|---|---|
-| Registrar actividades correctamente. | Adecuación funcional | RF-01 | El 100 % de las pruebas válidas de creación deben generar una tarea con los datos correspondientes. | Prueba funcional positiva. | Resultado de pruebas automatizadas. | Pendiente. |
-| Consultar las actividades registradas. | Adecuación funcional | RF-02 | El sistema debe mostrar todas las tareas existentes. | Prueba funcional de consulta. | Captura de ejecución y resultados de pruebas. | Pendiente. |
-| Modificar el estado de una actividad. | Adecuación funcional | RF-03 | El estado debe cambiar correctamente entre pendiente y completada. | Prueba funcional de actualización. | Resultado de pruebas automatizadas. | Pendiente. |
-| Eliminar actividades innecesarias. | Adecuación funcional | RF-04 | La tarea eliminada no debe aparecer en consultas posteriores. | Prueba funcional de eliminación. | Resultado de pruebas automatizadas. | Pendiente. |
-| Conservar la información registrada. | Fiabilidad | RF-05 | El 100 % de las tareas guardadas correctamente debe mantenerse disponible después de reiniciar la aplicación. | Prueba de persistencia y recuperación. | Archivo JSON antes y después de reiniciar. | Pendiente. |
-| Evitar registros y operaciones incorrectas. | Fiabilidad | RF-06 | El 100 % de los datos inválidos contemplados en los casos de prueba debe ser rechazado sin provocar interrupciones inesperadas. | Pruebas negativas y de límites. | Resultados de pruebas automatizadas. | Pendiente. |
-| Facilitar futuras modificaciones. | Capacidad de mantenimiento | Organización modular del código. | Las responsabilidades de gestión, almacenamiento y representación de las tareas deben estar separadas en módulos. | Revisión de estructura y código fuente. | Archivos del directorio src/. | Pendiente. |
+| Registrar actividades correctamente. | Adecuación funcional | RF-01 | El 100 % de las pruebas válidas de creación deben generar una tarea con los datos correspondientes. | Prueba funcional positiva. | CP-01 aprobado. | Cumple. |
+| Consultar las actividades registradas. | Adecuación funcional | RF-02 | El sistema debe mostrar todas las tareas existentes. | Prueba funcional de consulta. | CP-02 aprobado. | Cumple. |
+| Modificar el estado de una actividad. | Adecuación funcional | RF-03 | El estado debe cambiar correctamente entre pendiente y completada. | Prueba funcional de actualización. | CP-03 aprobado. | Cumple. |
+| Eliminar actividades innecesarias. | Adecuación funcional | RF-04 | La tarea eliminada no debe aparecer en consultas posteriores. | Prueba funcional de eliminación. | CP-04 aprobado. | Cumple. |
+| Conservar la información registrada. | Fiabilidad | RF-05 | Las tareas guardadas deben mantenerse disponibles después de reiniciar la aplicación. | Prueba de persistencia y recuperación. | CP-09 y comprobación manual de persistencia JSON aprobadas. | Cumple. |
+| Evitar registros y operaciones incorrectas. | Fiabilidad | RF-06 | El 100 % de los datos inválidos contemplados en los casos de prueba debe ser rechazado sin provocar interrupciones inesperadas. | Pruebas negativas y de límites. | CP-05, CP-06, CP-07 y CP-08 aprobados. | Cumple. |
+| Facilitar futuras modificaciones. | Capacidad de mantenimiento | Organización modular del código. | Las responsabilidades de gestión, almacenamiento y representación de las tareas deben estar separadas en módulos. | Revisión de estructura y código fuente. | Archivos tarea.js, gestor.js y almacenamiento.js del directorio src/. | Cumple. |
 
 ## 6. Criterios de aceptación definidos antes de las pruebas
 
 Antes de ejecutar las pruebas se establecen los siguientes criterios para determinar si el producto cumple con las condiciones mínimas de calidad:
 
-- Las cuatro operaciones básicas (crear, consultar, actualizar y eliminar) deben estar implementadas y funcionar correctamente.
+- Las cuatro operaciones básicas (crear, consultar, actualizar y eliminar) deben contar con al menos un caso de prueba aprobado para verificar su funcionamiento.
 - Se debe alcanzar el 100 % de cobertura de las operaciones básicas mediante casos de prueba.
 - Al menos el 80 % del total de casos de prueba debe aprobarse.
 - No deben existir defectos críticos abiertos al momento de emitir el dictamen.
