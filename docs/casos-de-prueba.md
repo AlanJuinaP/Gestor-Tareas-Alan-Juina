@@ -47,3 +47,13 @@ Durante la ejecución de los nueve casos de prueba no se identificaron defectos 
 | No aplica | No se registraron defectos durante la ejecución inicial. | No aplica | Sin defectos registrados |
 
 Aunque no se reportaron defectos, se reconoce que las pruebas realizadas cubren escenarios específicos y que todavía pueden existir situaciones no evaluadas.
+
+## 7. Verificación manual de persistencia JSON
+
+Además de las pruebas automatizadas, se realizó una comprobación manual del almacenamiento de información. Primero se creó una tarea utilizando el módulo principal del sistema y se verificó que sus datos quedaran registrados en el archivo `data/tareas.json`.
+
+Posteriormente, se inició una nueva instancia del gestor de tareas y se comprobó que la información guardada se recuperara correctamente. La tarea conservó su identificador, título, descripción, estado y fecha de creación.
+
+**Resultado:** Prueba aprobada. El sistema guardó y recuperó correctamente la información mediante el archivo JSON.
+
+**Observación:** Una vez terminada la comprobación, el archivo se dejó nuevamente vacío para mantener limpio el proyecto.
